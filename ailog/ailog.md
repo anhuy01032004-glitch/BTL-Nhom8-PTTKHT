@@ -7,7 +7,7 @@ Phương án AI đưa ra: AI giải thích ý nghĩa của ADR và AI log, đồ
 (docs, diagrams, adr, ailog, db, test, defense), file README.md và file ailog/ai-log.md.
 Phần sinh viên sửa: Thực hành tạo kho GitHub trực tiếp trên trình duyệt theo hướng dẫn và giữ nguyên cấu trúc thư mục theo yêu cầu của giảng viên.
 
-Xây dựng và tinh chỉnh ADR-001 (chọn mô hình phát triển)
+2. Xây dựng và tinh chỉnh ADR-001 (chọn mô hình phát triển)
 Mục đích: Soạn thảo ADR-001 dựa trên 6 mô hình đã học ở buổi 1 (Thác nước, Xoắn ốc, Agile, Chữ V, Scrum, RAD).
 Prompt đã dùng: Gửi nội dung kiến thức buổi 1 và yêu cầu viết ADR-001 chọn mô hình dễ làm, đơn giản, viết bình thường không dùng ký hiệu dấu sao, 
 đúng 4 mục (Bối cảnh, Phương án chọn, Phương án loại, Hệ quả) và gợi ý một hệ thống phổ biến, dễ phân tích.
