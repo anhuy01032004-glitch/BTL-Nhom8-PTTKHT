@@ -1,4 +1,4 @@
-# BTL-Nhom10-PTTKHT
+# BTL-Nhom8-PTTKHT
 Thành viên: 
 - Nguyễn An Huy
 - Lê Văn Chuẩn
